@@ -1,4 +1,3 @@
-
 import os
 import logging
 
@@ -69,7 +68,7 @@ async def button(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
 
 def main():
-    token = os.getenv("9060296550:AAFiUaKB36CiVXkJhQ6vNWm-HNdqBRmK1hg")
+    token = os.getenv("BOT_TOKEN")
 
     if not token:
         raise RuntimeError("BOT_TOKEN غير موجود في إعدادات Railway")
